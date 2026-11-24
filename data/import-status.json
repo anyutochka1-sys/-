@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-17T11:49:48.405207+00:00",
+  "checked_at": "2026-11-24T13:40:43.090047+00:00",
   "status": "failed",
   "reason": "Rosstat workbook download (https://www.rosstat.gov.ru/storage/mediabank/tab4-zpl_2025.xlsx): HTTP Error 404: Not Found"
 }
